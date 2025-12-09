@@ -169,9 +169,7 @@ php artisan route:clear
 
 ## 6. Chạy migration & seed dữ liệu
 ```bash
-php artisan migrate --seed
 
-php artisan storage:link
 ```
 Seeder sẽ tạo:
 - Admin mặc định: `admin@gmail.com` / `123456`

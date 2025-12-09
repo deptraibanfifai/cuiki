@@ -15,7 +15,7 @@ class MediaController extends Controller
             ->map(function ($path) {
                 return [
                     'path' => $path,
-                    'url' => Storage::disk('public')->url($path),
+                    'url' => asset('storage/' . $path),
                     'size' => Storage::disk('public')->size($path),
                 ];
             });
